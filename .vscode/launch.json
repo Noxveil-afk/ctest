@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/ctest",
-      "program": "d:/ctest/build/Debug/outDebug",
+      "cwd": "d:/vscode/ctest",
+      "program": "d:/vscode/ctest/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
